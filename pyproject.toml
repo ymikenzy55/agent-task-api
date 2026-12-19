@@ -1,0 +1,19 @@
+[project]
+name = "agent-task-api"
+version = "0.1.0"
+description = "Agent Task API"
+readme = "README.md"
+authors = [
+    { name = "Yeboeah Michael", email = "ymikenzy55@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.168.3",
+]
+
+[project.scripts]
+agent-task-api = "agent_task_api:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
